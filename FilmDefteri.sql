@@ -1,0 +1,14 @@
+CREATE TABLE Diziler(
+    DiziID INT IDENTITY(1,1) PRIMARY KEY,
+    DiziAdi NVARCHAR(100) NOT NULL
+)
+
+INSERT INTO Diziler (DiziAdi) VALUES ('Breaking Bad');
+
+CREATE TABLE Filmler(
+    FilmID INT IDENTITY (1,1) PRIMARY KEY,
+    FilmAdi NVARCHAR(100) NOT NULL
+)
+
+INSERT INTO Filmler(FilmAdi) VALUES ('Megan');
+INSERT INTO Filmler(FilmAdi) VALUES ('?');
